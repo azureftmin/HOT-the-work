@@ -36,6 +36,9 @@
 [usakun.wav](https://github.com/azureftmin/HOT-the-work/raw/refs/heads/main/files/usakun.wav)
 > 東方花映塚「狂気の瞳 ～ Invisible Full Moon」の前の耳コピ音源を変更し、より本家に似せた音源です。
 
+[chiptune.wav](https://github.com/azureftmin/HOT-the-work/raw/refs/heads/main/files/chiptune.wav)
+> ドラクエのかの有名な序曲の耳コピ音源です。適当に作りました。
+
 ###### `※ファイルをダウンロードした際のファイル名の一番最初に「file_」とつくことがありますが、中身のファイル自体は全く一緒なので気にしないでください。`
 
 -------
