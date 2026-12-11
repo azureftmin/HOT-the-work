@@ -39,6 +39,9 @@
 [chiptune.wav](https://github.com/azureftmin/HOT-the-work/raw/refs/heads/main/files/chiptune.wav)
 > ドラクエのかの有名な序曲の耳コピ音源です。適当に作りました。
 
+[idol.wav](https://github.com/azureftmin/HOT-the-work/raw/refs/heads/main/files/idol.wav)
+> YOASOBI「アイドル」の耳コピ音源です。
+
 ###### `※ファイルをダウンロードした際のファイル名の一番最初に「file_」とつくことがありますが、中身のファイル自体は全く一緒なので気にしないでください。`
 
 -------
